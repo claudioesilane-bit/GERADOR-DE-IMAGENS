@@ -1,0 +1,5 @@
+{
+  "name": "AI Storyboard Builder",
+  "description": "Generate a 6-scene storyboard from a single brief, maintaining character and aesthetic consistency. Features individual and zip download options for the generated images.",
+  "requestFramePermissions": []
+}
